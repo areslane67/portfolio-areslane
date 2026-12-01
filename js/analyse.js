@@ -26,7 +26,7 @@ const TEXTES = EN ? {
   mention: 'AI-generated analysis, based only on this portfolio. It may contain mistakes: feel free to ask me directly.',
   compteur: (n, max) => `${n} / ${max}`,
   contact: 'Contact me',
-  pasUneOffre: "This text doesn't look like a job, internship or work-study offer. Paste the offer's description (tasks, required skills…).",
+  pasUneOffre: "This text doesn't look like a job offer. Paste the offer's description (tasks, required skills…).",
   erreurs: {
     offre_trop_courte: 'The text is too short: paste the full offer (at least a few lines).',
     offre_trop_longue: 'The text is too long (6,000 characters max). Keep only the tasks and required skills.',
@@ -47,7 +47,7 @@ const TEXTES = EN ? {
   mention: "Analyse générée par une IA, uniquement à partir de ce portfolio. Elle peut contenir des erreurs : n'hésitez pas à me poser la question directement.",
   compteur: (n, max) => `${n} / ${max}`,
   contact: 'Me contacter',
-  pasUneOffre: "Ce texte ne ressemble pas à une offre d'emploi, de stage ou d'alternance. Collez la description de l'offre (missions, compétences recherchées…).",
+  pasUneOffre: "Ce texte ne ressemble pas à une offre d'emploi. Collez la description de l'offre (missions, compétences recherchées…).",
   erreurs: {
     offre_trop_courte: "Le texte est trop court : collez l'offre complète (au moins quelques lignes).",
     offre_trop_longue: 'Le texte est trop long (6 000 caractères maximum). Gardez les missions et les compétences demandées.',
@@ -78,16 +78,16 @@ const PROJETS = {
 };
 
 const EXEMPLE = EN
-  ? `Work-study position: Full-stack web developer (2 years)
+  ? `Full-stack web developer (permanent position)
 We are a digital agency building web applications for our clients.
 Tasks: develop React interfaces, build REST APIs with Node.js/Express, design and query SQL databases, take part in code reviews and agile ceremonies (Scrum).
 Required: React, JavaScript/TypeScript, Node.js, SQL, Git. Nice to have: Docker, AWS, automated tests.
-Rhythm: 3 weeks in the company / 1 week at school. Location: Paris.`
-  : `Alternance – Développeur web full-stack (H/F) – 2 ans
+Location: Paris.`
+  : `Développeur web full-stack (H/F) – CDI
 Agence digitale, nous développons des applications web pour nos clients.
 Missions : développer des interfaces en React, créer des API REST avec Node.js/Express, concevoir et interroger des bases de données SQL, participer aux revues de code et aux rituels agiles (Scrum).
 Profil : React, JavaScript/TypeScript, Node.js, SQL, Git. Un plus : Docker, AWS, tests automatisés.
-Rythme : 3 semaines en entreprise / 1 semaine en école. Lieu : Paris.`;
+Lieu : Paris.`;
 
 const TAILLE_MAX = 6000;
 const section = document.querySelector('[data-analyse]');

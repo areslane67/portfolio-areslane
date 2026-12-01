@@ -258,6 +258,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .accueil .footer-links { gap: 1rem; }
 }
 
+/* Téléphones : les deux boutons de l'accueil tiennent côte à côte */
+@media (max-width: 480px) {
+  .accueil .hero-actions { gap: .5rem; }
+  .accueil .hero-actions .btn { padding: .6rem .85rem; font-size: .85rem; }
+  .accueil .hero-actions .btn .icon { display: none; }
+}
+
 /* Petits téléphones : pied de page sur une ligne (les réseaux sont déjà en icônes au-dessus) et éléments resserrés */
 @media (max-width: 700px) and (max-height: 700px) {
   .accueil .footer-links { display: none; }
@@ -270,7 +277,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 /* Écran très bas (téléphone à l'horizontale, très petit téléphone) : on laisse défiler plutôt que de couper le contenu */
-@media (max-height: 460px), (max-width: 700px) and (max-height: 539px) {
+@media (max-height: 460px), (max-width: 700px) and (max-height: 539px), (max-width: 340px) and (max-height: 599px) {
   .accueil { height: auto; min-height: 100vh; overflow: visible; }
 }
 

@@ -6,11 +6,11 @@
 export const PROFIL = `
 # Areslane Haddadi — développeur web full-stack
 
-## Recherche
-Alternance en développement web (Île-de-France).
+## Situation
+Diplômé d'un Mastère en 2026, basé en Île-de-France.
 
 ## Formation
-- 2024 – 2026 (en cours) : Mastère européen Expert IT – Applications intelligentes et Big Data, ITIC Paris.
+- 2024 – 2026 (diplôme obtenu) : Mastère européen Expert IT – Applications intelligentes et Big Data, ITIC Paris.
 - 2023 – 2024 : Bachelor Concepteur Développeur d'Applications (CDA), ITIC Paris.
 - 2020 – 2023 : BTS Services Informatiques aux Organisations (SIO), ITIC Paris.
 - 2020 : CESS (baccalauréat belge), technicien en comptabilité, Athénée Royal d'Ixelles.

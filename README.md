@@ -4,7 +4,7 @@
 
 **[Voir le portfolio en ligne](https://areslane67.github.io/portfolio-areslane/)** · [English version](https://areslane67.github.io/portfolio-areslane/en/)
 
-Développeur web full-stack, **en recherche d'alternance**.
+Développeur web full-stack.
 
 Ce portfolio présente mon parcours, mes compétences et mes projets. Il intègre une fonctionnalité d'intelligence artificielle : **l'analyse d'offre d'emploi**. Un recruteur colle une offre, et l'IA indique quels projets et compétences de mon profil y correspondent, et ce qui me manque.
 

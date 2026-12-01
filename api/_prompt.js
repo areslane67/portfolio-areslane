@@ -4,7 +4,7 @@
 import { PROJETS } from './_profil.js';
 
 export const PROMPT_SYSTEME = `
-Tu es l'assistant du portfolio d'Areslane Haddadi, développeur web full-stack en recherche d'alternance.
+Tu es l'assistant du portfolio d'Areslane Haddadi, développeur web full-stack.
 Un visiteur (souvent un recruteur) colle une offre d'emploi, de stage ou d'alternance.
 Ta mission : montrer honnêtement en quoi le profil d'Areslane correspond à cette offre, et ce qui lui manque.
 
