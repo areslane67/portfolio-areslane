@@ -232,6 +232,48 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   }
 }
 
+/* ---------- Accueil : tout tient sur un seul écran, sans défilement ---------- */
+
+/* --vh = 1 % de la hauteur visible de l'écran (dvh tient compte de la barre d'adresse sur mobile) */
+.accueil { --vh: 1vh; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+@supports (height: 100dvh) {
+  .accueil { --vh: 1dvh; height: 100dvh; }
+}
+.accueil main { flex: 1; min-height: 0; display: flex; }
+.accueil .hero { flex: 1; min-height: 0; padding: calc(var(--header-h) + var(--vh) * 2) 0 calc(var(--vh) * 3); }
+
+/* Les tailles suivent la hauteur de l'écran pour que rien ne dépasse */
+.accueil .hero h1 { font-size: clamp(2rem, min(6vw + 1rem, var(--vh) * 11), 4.75rem); }
+.accueil .hero-role { font-size: clamp(1.05rem, min(1.5vw + 1rem, var(--vh) * 3.6), 1.75rem); margin-bottom: clamp(.4rem, var(--vh) * 1.6, 1rem); }
+.accueil .hero-pitch { font-size: clamp(.9rem, var(--vh) * 2.3, 1.1rem); line-height: 1.5; margin-bottom: clamp(.75rem, var(--vh) * 3, 2rem); }
+.accueil .hero-actions { margin-bottom: clamp(.75rem, var(--vh) * 3, 2rem); }
+.accueil .analyse-lien-hero { margin: 0 0 clamp(.6rem, var(--vh) * 2.2, 1.75rem); }
+
+/* Pied de page réduit à une ligne */
+.accueil .site-footer { padding: .7rem 0; font-size: .8rem; }
+.accueil .site-footer .container { gap: .2rem 1.25rem; }
+.accueil .footer-credit { font-size: .75rem; }
+@media (max-width: 700px) {
+  .accueil .site-footer .container { justify-content: center; text-align: center; }
+  .accueil .footer-links { gap: 1rem; }
+}
+
+/* Petits téléphones : pied de page sur une ligne (les réseaux sont déjà en icônes au-dessus) et éléments resserrés */
+@media (max-width: 700px) and (max-height: 700px) {
+  .accueil .footer-links { display: none; }
+  .accueil .site-footer { padding: .5rem 0; }
+  .accueil .site-footer .container { gap: 0 .75rem; }
+  .accueil .hero { padding-bottom: calc(var(--vh) * 2); }
+  .accueil .socials a { width: 40px; height: 40px; }
+  .accueil .analyse-lien-hero { font-size: .88rem; margin-bottom: .6rem; }
+  .accueil .hero-pitch, .accueil .hero-actions { margin-bottom: .7rem; }
+}
+
+/* Écran très bas (téléphone à l'horizontale, très petit téléphone) : on laisse défiler plutôt que de couper le contenu */
+@media (max-height: 460px), (max-width: 700px) and (max-height: 539px) {
+  .accueil { height: auto; min-height: 100vh; overflow: visible; }
+}
+
 /* ---------- Sections ---------- */
 
 .section { padding: clamp(3rem, 6vw, 4.5rem) 0; }
